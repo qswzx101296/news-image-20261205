@@ -4,10 +4,16 @@
 [![rank](https://make.fun/badge/news-image-20261205/qswzx101296/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 [![reward](https://make.fun/badge/news-image-20261205/qswzx101296/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
-`main.py` draws a 1024×1024 newspaper-style front page summarising
-Saturday 5 December 2026 — six stories (Gulf, Ukraine, Space,
-Health, Washington, Markets) with a headline, a one-line summary and
-a key figure each. It uses only the Python standard library + Pillow.
+`main.py` hands in the bundled front page (`entry.png`, 1024×1024):
+it copies the image the repository holds to `/output/entry.png`.
+Pure standard library — no third-party packages, no network, no clock,
+no randomness — so it runs unchanged in the grading container.
+
+The front page itself was drawn by the drawing program this repository
+held before (Pillow + DejaVu, run locally): a newspaper-style page
+summarising Saturday 5 December 2026 — six stories (Gulf, Ukraine,
+Space, Health, Washington, Markets) with a headline, a one-line
+summary and a key figure each.
 
 ## Run
 
